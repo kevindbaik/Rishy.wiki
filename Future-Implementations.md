@@ -19,3 +19,4 @@
 ## 4. Likes
 * Users should be able to like a post, and every post should have a visible like counter
 * Users should also be able to unlike a post.
+* Based on a users likes, a suggested posts feed will be shown for them on their feed.

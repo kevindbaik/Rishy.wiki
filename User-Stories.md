@@ -68,7 +68,7 @@
 ## [2. Comments](https://github.com/kevindbaik/Rishy/wiki/User-Stories#2-comments)
 ## [Create Comments](https://github.com/kevindbaik/Rishy/wiki/User-Stories#create-tags)
 *As a logged in user, I want to be able to post new comments.
-   - When I'm on the /posts/:postId page:
+   - When I'm on the /posts/postid page:
       - I should be able to click on the "create comment" button for any of post I didn't create.
       - I can type in any text I want and leave my feedback.
          - So that I can share my opinion and discuss with others.
@@ -81,7 +81,7 @@
 
 ## [Updating Comments](https://github.com/kevindbaik/Rishy/wiki/User-Stories#updating-comments)
 *As a logged in user, I want to be able to edit my comment of a post by clicking on an "Edit" button.
-   - When I'm on the /posts/:id:
+   - When I'm on the /posts/id:
       - I can click "Edit" to make permanent changes to my comment on a post.
          - So that I can fix any errors I make in my comment.
 
